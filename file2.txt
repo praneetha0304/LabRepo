@@ -1,1 +1,3 @@
 this is file2.
+this is new branch line.
+this is main line(2)
